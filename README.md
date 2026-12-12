@@ -10,7 +10,7 @@
 Built with Flutter
 
 ## 🎦 Video Demonstration
-🎥 [Watch App Demo]([https://drive.google.com/file/d/1x_pNLTuxOisenYfKMG3EF4ck6RUOlrL8/view?usp=sharing])
+🎥 [Watch App Demo](https://drive.google.com/file/d/1x_pNLTuxOisenYfKMG3EF4ck6RUOlrL8/view?usp=sharing)
 
 ## 📱 Screenshot
 ![Image](https://github.com/user-attachments/assets/adbf36e7-6119-4623-a9bf-e06dea8b5740)
